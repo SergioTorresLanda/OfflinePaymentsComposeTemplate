@@ -1,0 +1,9 @@
+# Maestro UI Automation Script: payment_flow.yaml
+appId: com.apkings.hamsa
+---
+- launchApp
+- tapOn: "Amount (MXN)"
+- inputText: "150.00"
+- tapOn: "Process Payment"
+- assertVisible: "Success"
+- tapOn: "OK"
